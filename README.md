@@ -1,14 +1,14 @@
-# Peer Powered Learning Grove
+# SavvyScroll
 
 1. Concept & Vision
-Platform Type: Educational Social Media & Collaborative Learning Web App ("Knowledge-First Social Feed").
+   Platform Type: Educational Social Media & Collaborative Learning Web App ("Knowledge-First Social Feed").
 
 Core Purpose: Transform passive scrolling into active learning. Users create accounts, connect with peers currently online studying, share visual "Knowledge Threads" (diagrams, book summaries, notes, infographics), read automated daily insights from built-in Knowledge Bots, and use an integrated, strictly study-focused Virtual Tutor.
 
 Content Rule: Strict education-only policy. Every uploaded post must be an informative image paired with structured study takeaways. Non-educational posts are automatically filtered out before publishing.
 
 2. UI/UX & Color Theme Specification
-Design Philosophy: Formal, decent, modern, and editorial—combining the familiar 3-column layout of modern social networks with the clean typography of digital publications.
+   Design Philosophy: Formal, decent, modern, and editorial—combining the familiar 3-column layout of modern social networks with the clean typography of digital publications.
 
 Color Palette (Low-Contrast Blush, White & Matte Black):
 
@@ -29,7 +29,7 @@ Muted Rose Accent (#B56576) for active navigation indicators, bookmark icons, an
 Typography: Clean modern sans-serif (Inter or Plus Jakarta Sans) for navigation, buttons, and threads, paired with a classic editorial serif (Lora or Merriweather) for book summaries and lesson headlines.
 
 3. Screen-by-Screen Layout Architecture
-Authentication & Onboarding Screen:
+   Authentication & Onboarding Screen:
 
 Minimalist split-screen layout. Left side features the platform mission statement; right side handles Sign Up / Log In and lets new users select their favorite study topics (e.g., Mathematics, Science, Literature, Programming, History) and set their current study status.
 
@@ -51,14 +51,14 @@ Featured Knowledge Bots: Automated educational profiles (e.g., @BookDigest, @Sci
 
 Virtual Study Tutor Panel:
 
-Accessible via the sidebar or quick-launch button. A clean, distraction-free Q&A interface where students can type academic questions or upload photos of textbook problems to receive step-by-step explanations.
+Accessible via the sidebar or quick-launch button. A clean, distraction-free Q\&A interface where students can type academic questions or upload photos of textbook problems to receive step-by-step explanations.
 
 Create Post Modal:
 
 Drag-and-drop image uploader paired with a structured text editor (Title + Key Takeaways). Includes an automated verification step that checks whether the upload is genuinely educational before publishing it to the live feed.
 
 4. Technical Architecture & Backend (Supabase)
-Frontend Stack: Modern component-based framework (Next.js / React) styled with Tailwind CSS using the custom white, black, and muted blush theme variables.
+   Frontend Stack: Modern component-based framework (Next.js / React) styled with Tailwind CSS using the custom white, black, and muted blush theme variables.
 
 Backend & Database (Supabase):
 
@@ -83,7 +83,7 @@ Real-Time Engine: Live presence tracking to display online users instantly, alon
 Security Rules: Row-Level Security (RLS) ensuring users can only modify their own posts and view their own private messages.
 
 5. Intelligent Guardrails & Automated Workflows
-Study-Only Tutor Restriction: System-level rules force the Virtual Tutor to strictly answer academic, skill-building, and book-related questions. Any off-topic prompts (gaming, movies, gossip, casual entertainment) are politely declined with a prompt to return to studying. Problem-solving responses are structured step-by-step rather than giving away bare answers.
+   Study-Only Tutor Restriction: System-level rules force the Virtual Tutor to strictly answer academic, skill-building, and book-related questions. Any off-topic prompts (gaming, movies, gossip, casual entertainment) are politely declined with a prompt to return to studying. Problem-solving responses are structured step-by-step rather than giving away bare answers.
 
 Automated Content Gatekeeper: Every user post passes through an automated content check before going live to ensure the image and text are educational, keeping memes and off-topic media off the platform.
 

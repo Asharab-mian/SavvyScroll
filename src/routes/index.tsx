@@ -1,23 +1,33 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { useEffect } from "react";
+import { AuthLoading } from "@/components/auth/AuthLayout";
+import { useAuth } from "@/hooks/useAuth";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
-  component: Index,
+  component: EntryRedirect,
+  head: () => ({
+    meta: [
+      { title: "SavvyScroll — Knowledge-First Social Feed" },
+      {
+        name: "description",
+        content: "Transform passive scrolling into active learning with SavvyScroll.",
+      },
+    ],
+  }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
+/**
+ * The app entry point sends signed-in learners to the main feed and everyone
+ * else to the sign-in page.
+ */
+function EntryRedirect() {
+  const { user, loading } = useAuth();
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    if (loading) return;
+    void navigate({ to: user ? "/feed" : "/login", replace: true });
+  }, [loading, user, navigate]);
+
+  return <AuthLoading />;
 }
