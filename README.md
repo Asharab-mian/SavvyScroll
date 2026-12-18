@@ -91,14 +91,9 @@ Automated Book & Topic Publisher: A background workflow periodically generates v
 
 This project was built with [Lovable](https://lovable.dev).
 
-## Build with Lovable
+## Build with
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/199e1b20-5d87-41ad-a6eb-cda3907b8143).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
+SavvyScroll is built as a full-stack educational social web app using Next.js with TypeScript and Tailwind CSS on the frontend for a clean, calm interface, while Supabase handles the entire backend including authentication, PostgreSQL database, image storage, real-time online presence, messaging, and secure Edge Functions. Google Gemini (accessed through Google AI Studio) powers the three AI features — the strict study-only tutor, polite post moderation, and automated bots that search the web and publish one educational post in each category (News, Articles, Study, Books) every six hours. The only API keys required are the Supabase Project URL + Anon Key (safe for frontend), Supabase Service Role Key (used only in Edge Functions), and the Gemini API Key (stored securely as a Supabase secret). The app is developed inside Trae and can be hosted for free on Vercel.
 ## Development
 
 Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
